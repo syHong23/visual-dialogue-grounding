@@ -1,0 +1,11 @@
+{
+  "final_accuracy": 0.47,
+  "random_baseline": 0.25,
+  "improvement_over_random": 0.21999999999999997,
+  "ablation": {
+    "random": 0.25,
+    "clip_similarity": 1.0
+  },
+  "n_epochs": 300,
+  "convergence_epoch": 300
+}
